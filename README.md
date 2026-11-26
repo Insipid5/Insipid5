@@ -8,7 +8,7 @@
 
 <img src="assets/card-reelfree.svg" width="32%" alt="ReelFree: blocks Reels, Shorts and For You feeds while keeping messages. Launching, Android first, iOS next." />
 <img src="assets/card-veyro.svg" width="32%" alt="Veyro: my app factory, a Claude Code plugin that takes an app from idea to store in 11 phases. Private, shared with members of my course." />
-<a href="https://visualbite.net"><img src="assets/card-visualbite.svg" width="32%" alt="VisualBite: AR and 3D QR menus for restaurants. Live at visualbite.net." /></a>
+<a href="https://visualbite.ch"><img src="assets/card-visualbite.svg" width="32%" alt="VisualBite: AR and 3D QR menus for restaurants. Live at visualbite.ch." /></a>
 
 <h3>Stack</h3>
 
