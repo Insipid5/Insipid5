@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Cofi builds open-source alternatives to expensive SaaS. Self-host free, optional hosted cloud." />
 
-<p>Hi, I'm Cofi (Filip) from Belgrade. I build open-source alternatives to expensive SaaS.<br/>Self-host it free, or use the optional hosted cloud. Background in e-commerce and Facebook ads.</p>
+<p>Hi, I'm Cofi. I build open-source alternatives to expensive SaaS.<br/>Self-host it free, or use the optional hosted cloud. Background in e-commerce and Facebook ads.</p>
 
 <h3>Featured project</h3>
 
