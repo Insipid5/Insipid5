@@ -1,36 +1,45 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Pixel-art night scene: COFI, I build apps with AI" />
+<img src="assets/banner.svg" width="100%" alt="Cofi builds open-source alternatives to expensive SaaS. Self-host free, optional hosted cloud." />
 
-<p>Hi, I'm Cofi. I build mobile subscription apps with AI, fast.<br/>Background in e-commerce and Facebook ads.</p>
+<p>Hi, I'm Cofi (Filip) from Belgrade. I build open-source alternatives to expensive SaaS.<br/>Self-host it free, or use the optional hosted cloud. Background in e-commerce and Facebook ads.</p>
 
-<h3>Building now</h3>
+<h3>Featured project</h3>
 
-<img src="assets/card-reelfree.svg" width="32%" alt="ReelFree: blocks Reels, Shorts and For You feeds while keeping messages. Launching, Android first, iOS next." />
-<img src="assets/card-veyro.svg" width="32%" alt="Veyro: my app factory, a Claude Code plugin that takes an app from idea to store in 11 phases. Private, shared with members of my course." />
-<a href="https://visualbite.ch"><img src="assets/card-visualbite.svg" width="32%" alt="VisualBite: AR and 3D QR menus for restaurants. Live at visualbite.ch." /></a>
+<img src="assets/card-openmargin.svg" width="100%" alt="OpenMargin: the open-source alternative to Triple Whale. Know your true profit, every day. Shopify and Meta ads true-profit dashboard, daily profit digest, per-order receipts, profit bridge, API and MCP, three themes. AGPL-3.0." />
+
+<p>
+  <a href="https://openmargin-demo-production.up.railway.app"><img src="assets/button-demo.svg" height="44" alt="OpenMargin live demo" /></a>
+  <a href="https://github.com/Insipid5/openmargin"><img src="assets/button-repo.svg" height="44" alt="OpenMargin repo on GitHub" /></a>
+</p>
+
+<p><sub>The repo goes public soon. More open-source alternatives coming.</sub></p>
+
+<h3>Also building</h3>
+
+<img src="assets/card-reelfree.svg" width="40%" alt="ReelFree: blocks Reels, Shorts and For You feeds while keeping messages. Launching, Android first, iOS next." />
+<img src="assets/card-veyro.svg" width="40%" alt="Veyro: my app factory, a Claude Code plugin that takes an app from idea to store in 11 phases. Private." />
 
 <h3>Stack</h3>
 
 <p>
-  <img src="https://img.shields.io/badge/Kotlin-2b3566?style=flat-square&color=2b3566&logoColor=white&logo=kotlin" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Jetpack_Compose-2b3566?style=flat-square&color=2b3566&logoColor=white&logo=jetpackcompose" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/Swift_%2F_Screen_Time-2b3566?style=flat-square&color=2b3566&logoColor=white&logo=swift" alt="Swift / Screen Time" />
-  <img src="https://img.shields.io/badge/React_Native_%2B_Expo-2b3566?style=flat-square&color=2b3566&logoColor=white&logo=expo" alt="React Native + Expo" />
+  <img src="https://img.shields.io/badge/Next.js-2b3566?style=flat-square&color=2b3566&logoColor=white&logo=nextdotjs" alt="Next.js" />
   <img src="https://img.shields.io/badge/TypeScript-2b3566?style=flat-square&color=2b3566&logoColor=white&logo=typescript" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-2b3566?style=flat-square&color=2b3566&logoColor=white&logo=python" alt="Python" />
-  <img src="https://img.shields.io/badge/Cloudflare_Workers-2b3566?style=flat-square&color=2b3566&logoColor=white&logo=cloudflareworkers" alt="Cloudflare Workers" />
-  <img src="https://img.shields.io/badge/Supabase-2b3566?style=flat-square&color=2b3566&logoColor=white&logo=supabase" alt="Supabase" />
-  <img src="https://img.shields.io/badge/RevenueCat-2b3566?style=flat-square&color=2b3566&logoColor=white" alt="RevenueCat" />
+  <img src="https://img.shields.io/badge/Postgres-2b3566?style=flat-square&color=2b3566&logoColor=white&logo=postgresql" alt="Postgres" />
+  <img src="https://img.shields.io/badge/Drizzle-2b3566?style=flat-square&color=2b3566&logoColor=white&logo=drizzle" alt="Drizzle" />
+  <img src="https://img.shields.io/badge/Playwright-2b3566?style=flat-square&color=2b3566&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Railway-2b3566?style=flat-square&color=2b3566&logoColor=white&logo=railway" alt="Railway" />
+  <img src="https://img.shields.io/badge/Kotlin-2b3566?style=flat-square&color=2b3566&logoColor=white&logo=kotlin" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Expo-2b3566?style=flat-square&color=2b3566&logoColor=white&logo=expo" alt="Expo" />
   <img src="https://img.shields.io/badge/Claude_Code-2b3566?style=flat-square&color=2b3566&logoColor=white&logo=claude" alt="Claude Code" />
 </p>
 
 <h3>How I work</h3>
 
 <p>
-▸ AI agents build the app<br/>
-▸ A robot tests every build on a real emulator<br/>
-▸ I review it and ship
+&#9656; AI agents write the code<br/>
+&#9656; Automated tests (Playwright, real emulators) check every build<br/>
+&#9656; I review it and ship
 </p>
 
 <br/>
@@ -41,6 +50,6 @@
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/Insipid5/Insipid5/output/github-contribution-grid-snake.svg" />
 </picture>
 
-<p><sub>Currently launching ReelFree and building more apps with Veyro.</sub></p>
+<p><sub>Building OpenMargin in the open.</sub></p>
 
 </div>
