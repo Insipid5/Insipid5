@@ -1,7 +1,7 @@
 <div align="center">
 
 
-<p>Hi, I'm Cofi. I build open-source alternatives to expensive SaaS.<br/>Self-host it free, or use the optional hosted cloud. Background in e-commerce and Facebook ads.</p>
+<p>Hi, I'm Cofi. I build open-source alternatives to expensive SaaS.</p>
 
 <h3>Featured project</h3>
 
