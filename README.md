@@ -14,6 +14,13 @@
 
 <p><sub>The repo goes public soon. More open-source alternatives coming.</sub></p>
 
+<h3>Just shipped</h3>
+
+<a href="https://github.com/Insipid5/digsite"><img src="assets/card-digsite.svg" height="236" alt="digsite: any git repo as a geological cross-section. Fossils, amber, one layer per year of code. New, open source, MIT." /></a>
+<a href="https://insipid5.github.io/digsite/gallery/git/digsite.html"><img src="https://raw.githubusercontent.com/Insipid5/digsite/main/docs/gallery/git/thumb.png" height="236" alt="digsite poster of git/git: 22 years of history as rock layers" /></a>
+
+<p><sub>Every git repo is a dig site. <a href="https://insipid5.github.io/digsite/">See the gallery</a>.</sub></p>
+
 <h3>Also building</h3>
 
 <img src="assets/card-reelfree.svg" width="40%" alt="ReelFree: blocks Reels, Shorts and For You feeds while keeping messages. Launching, Android first, iOS next." />
