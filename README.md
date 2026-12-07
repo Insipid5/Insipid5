@@ -14,7 +14,17 @@
 
 <p><sub>The repo goes public soon. More open-source alternatives coming.</sub></p>
 
-<h3>Just shipped</h3>
+<h3>New: the Agent safety kit</h3>
+
+<p>Three free, local tools for anyone who codes with Claude Code, Codex or Gemini CLI. No API keys, no signup.</p>
+
+<a href="https://github.com/Insipid5/looselips"><img src="assets/card-looselips.svg" width="32%" alt="looselips: agent secret-leak scanner. Your AI agents talk. looselips finds what they leaked." /></a>
+<a href="https://github.com/Insipid5/baitrepo"><img src="assets/card-baitrepo.svg" width="32%" alt="baitrepo: prompt-injection range. A booby-trapped repo that tests whether your coding agent obeys hidden injections." /></a>
+<a href="https://github.com/Insipid5/sayitonce"><img src="assets/card-sayitonce.svg" width="32%" alt="sayitonce: finds the corrections you keep repeating to your coding agent and writes them into CLAUDE.md. Say it once." /></a>
+
+<p><sub><a href="https://github.com/Insipid5/looselips">looselips</a> finds secrets your agents wrote to disk · <a href="https://github.com/Insipid5/baitrepo">baitrepo</a> tests your agent against prompt injection · <a href="https://github.com/Insipid5/sayitonce">sayitonce</a> turns repeated corrections into rules</sub></p>
+
+<h3>Also shipped</h3>
 
 <a href="https://github.com/Insipid5/digsite"><img src="assets/card-digsite.svg" height="236" alt="digsite: any git repo as a geological cross-section. Fossils, amber, one layer per year of code. New, open source, MIT." /></a>
 <a href="https://insipid5.github.io/digsite/gallery/git/digsite.html"><img src="https://raw.githubusercontent.com/Insipid5/digsite/main/docs/gallery/git/thumb.png" height="236" alt="digsite poster of git/git: 22 years of history as rock layers" /></a>
