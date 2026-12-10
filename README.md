@@ -1,40 +1,114 @@
 <div align="center">
 
+<h2>Hi, I'm Cofi.</h2>
 
-<p>Hi, I'm Cofi. I build open-source alternatives to expensive SaaS.</p>
+<p>I build open-source alternatives to expensive SaaS, and free tools for people who code with AI agents.</p>
 
-<h3>Featured project</h3>
+<br/>
 
-<img src="assets/card-openmargin.svg" width="100%" alt="OpenMargin: the open-source alternative to Triple Whale. Know your true profit, every day. Shopify and Meta ads true-profit dashboard, daily profit digest, per-order receipts, profit bridge, API and MCP, three themes. AGPL-3.0." />
+<h3>Open-source alternatives</h3>
+
+<p><sub>Self-host for free with every feature, or let me host it for you.</sub></p>
+
+<br/>
+
+<!-- OpenMargin -->
+<a href="https://github.com/Insipid5/openmargin">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Insipid5/openmargin/main/docs/images/banner-dark.png" />
+    <img src="https://raw.githubusercontent.com/Insipid5/openmargin/main/docs/images/banner-light.png" width="100%" alt="OpenMargin: Know your true profit, every day. The open-source alternative to Triple Whale. Free to self-host." />
+  </picture>
+</a>
+
+<p><b>OpenMargin</b> · The open-source alternative to Triple Whale. A true-profit dashboard for Shopify stores that run ads.</p>
 
 <p>
-  <a href="https://openmargin-demo-production.up.railway.app"><img src="assets/button-demo.svg" height="44" alt="OpenMargin live demo" /></a>
-  <a href="https://github.com/Insipid5/openmargin"><img src="assets/button-repo.svg" height="44" alt="OpenMargin repo on GitHub" /></a>
+  <a href="https://insipid5.github.io/openmargin/"><img src="assets/btn-om-site.svg" height="40" alt="OpenMargin website" /></a>
+  <a href="https://openmargin-demo-production.up.railway.app"><img src="assets/btn-om-demo.svg" height="40" alt="OpenMargin live demo" /></a>
+  <a href="https://github.com/Insipid5/openmargin"><img src="assets/btn-om-repo.svg" height="40" alt="OpenMargin on GitHub" /></a>
+  <a href="https://buy.polar.sh/polar_cl_uMpXJ9VDrkPUrjHrtXHNPGO3Sm9zvL562GZ8q4UhAdG"><img src="assets/btn-om-cloud.svg" height="40" alt="Hosted OpenMargin Cloud from $19 a month" /></a>
 </p>
 
-<p><sub>The repo goes public soon. More open-source alternatives coming.</sub></p>
+<br/>
 
-<h3>New: the Agent safety kit</h3>
+<!-- OpenRetain -->
+<a href="https://github.com/Insipid5/openretain">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Insipid5/openretain/main/docs/images/banner-dark.png" />
+    <img src="https://raw.githubusercontent.com/Insipid5/openretain/main/docs/images/banner-light.png" width="100%" alt="OpenRetain: Keep the customers who click Cancel. The open-source alternative to Churnkey. Free to self-host." />
+  </picture>
+</a>
 
-<p>Three free, local tools for anyone who codes with Claude Code, Codex or Gemini CLI. No API keys, no signup.</p>
+<p><b>OpenRetain</b> · The open-source alternative to Churnkey. Cancel flows with save offers, failed-payment recovery and win-back emails for SaaS on Stripe.</p>
+
+<p>
+  <a href="https://insipid5.github.io/openretain/"><img src="assets/btn-or-site.svg" height="40" alt="OpenRetain website" /></a>
+  <a href="https://github.com/Insipid5/openretain#try-it-in-two-minutes"><img src="assets/btn-or-demo.svg" height="40" alt="Try the OpenRetain demo" /></a>
+  <a href="https://github.com/Insipid5/openretain"><img src="assets/btn-or-repo.svg" height="40" alt="OpenRetain on GitHub" /></a>
+</p>
+
+<br/>
+<br/>
+
+<h3>Agent safety kit</h3>
+
+<p>Three free, local tools for anyone who codes with Claude Code, Codex or Gemini CLI.<br/>No API keys, no signup. On npm and the GitHub Marketplace.</p>
 
 <a href="https://github.com/Insipid5/looselips"><img src="assets/card-looselips.svg" width="32%" alt="looselips: agent secret-leak scanner. Your AI agents talk. looselips finds what they leaked." /></a>
 <a href="https://github.com/Insipid5/baitrepo"><img src="assets/card-baitrepo.svg" width="32%" alt="baitrepo: prompt-injection range. A booby-trapped repo that tests whether your coding agent obeys hidden injections." /></a>
 <a href="https://github.com/Insipid5/sayitonce"><img src="assets/card-sayitonce.svg" width="32%" alt="sayitonce: finds the corrections you keep repeating to your coding agent and writes them into CLAUDE.md. Say it once." /></a>
 
-<p><sub><a href="https://github.com/Insipid5/looselips">looselips</a> finds secrets your agents wrote to disk · <a href="https://github.com/Insipid5/baitrepo">baitrepo</a> tests your agent against prompt injection · <a href="https://github.com/Insipid5/sayitonce">sayitonce</a> turns repeated corrections into rules</sub></p>
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <b><a href="https://github.com/Insipid5/looselips">looselips</a></b><br/>
+      <sub>Finds the secrets your agents leaked</sub><br/>
+      <code>npx looselips</code><br/>
+      <sub><a href="https://www.npmjs.com/package/looselips">npm</a> · <a href="https://github.com/marketplace/actions/looselips-agent-secret-scanner">Marketplace</a> · <a href="https://insipid5.github.io/looselips/">site</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <b><a href="https://github.com/Insipid5/baitrepo">baitrepo</a></b><br/>
+      <sub>Tests agents against prompt injection</sub><br/>
+      <code>npx baitrepo</code><br/>
+      <sub><a href="https://www.npmjs.com/package/baitrepo">npm</a> · <a href="https://github.com/marketplace/actions/baitrepo-prompt-injection-range">Marketplace</a> · <a href="https://insipid5.github.io/baitrepo/">site</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <b><a href="https://github.com/Insipid5/sayitonce">sayitonce</a></b><br/>
+      <sub>Turns repeated corrections into rules</sub><br/>
+      <code>npx sayitonce</code><br/>
+      <sub><a href="https://www.npmjs.com/package/sayitonce">npm</a> · <a href="https://github.com/marketplace/actions/sayitonce-agent-rules-check">Marketplace</a> · <a href="https://insipid5.github.io/sayitonce/">site</a></sub>
+    </td>
+  </tr>
+</table>
 
-<h3>Also shipped</h3>
+<br/>
 
-<a href="https://github.com/Insipid5/digsite"><img src="assets/card-digsite.svg" height="236" alt="digsite: any git repo as a geological cross-section. Fossils, amber, one layer per year of code. New, open source, MIT." /></a>
-<a href="https://insipid5.github.io/digsite/gallery/git/digsite.html"><img src="https://raw.githubusercontent.com/Insipid5/digsite/main/docs/gallery/git/thumb.png" height="236" alt="digsite poster of git/git: 22 years of history as rock layers" /></a>
+<h3>Other projects</h3>
 
-<p><sub>Every git repo is a dig site. <a href="https://insipid5.github.io/digsite/">See the gallery</a>.</sub></p>
+<table>
+  <tr>
+    <td><b><a href="https://github.com/Insipid5/digsite">digsite</a></b></td>
+    <td>Any git repo as a geological cross-section: one rock layer per year, deleted files as fossils. <a href="https://insipid5.github.io/digsite/">Gallery</a></td>
+  </tr>
+  <tr>
+    <td><b>Veyro</b></td>
+    <td>My app factory: a Claude Code plugin that takes a mobile app from idea to store. <sub>Private</sub></td>
+  </tr>
+  <tr>
+    <td><b>ReelFree</b></td>
+    <td>Blocks Reels, Shorts and For You feeds and keeps your messages. Android and iOS. <sub>Private</sub></td>
+  </tr>
+  <tr>
+    <td><b>Glasswise</b></td>
+    <td>An app that helps you drink less, built with the Veyro factory. <sub>Private</sub></td>
+  </tr>
+  <tr>
+    <td><b>Visionbite</b></td>
+    <td>3D and AR restaurant menus as a SaaS platform. <sub>Private</sub></td>
+  </tr>
+</table>
 
-<h3>Also building</h3>
-
-<img src="assets/card-reelfree.svg" width="40%" alt="ReelFree: blocks Reels, Shorts and For You feeds while keeping messages. Launching, Android first, iOS next." />
-<img src="assets/card-veyro.svg" width="40%" alt="Veyro: my app factory, a Claude Code plugin that takes an app from idea to store in 11 phases. Private." />
+<br/>
 
 <h3>Stack</h3>
 
@@ -65,7 +139,5 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Insipid5/Insipid5/output/github-contribution-grid-snake.svg" />
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/Insipid5/Insipid5/output/github-contribution-grid-snake.svg" />
 </picture>
-
-<p><sub>Building OpenMargin in the open.</sub></p>
 
 </div>
